@@ -1,4 +1,4 @@
-This is a 6809 assembly language one or two player arcade game for the Dragon 32.  The object of the game drive you car, gaining as many points as posisble while avoiding your opponents.  Joysticks are required.
+This is a 6809 assembly language one or two player arcade game for the Dragon 32.  The object of the game is to drive your car, gaining as many points as posisble while avoiding your opponents.  Joysticks are required.
 
 The program was written by Brian Cadge and originally published in the June 1984 edition of Dragon User Magazine.
 
